@@ -1,0 +1,237 @@
+{
+  "title": "Prenotazione delle sale riunioni",
+  "description": "Calendario settimanale per consultare le prenotazioni e registrare nuove richieste delle sale comunali.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Prenotazioni delle sale nella settimana corrente, con disponibilità e orari.",
+      "metrics": [
+        {
+          "label": "Prenotazioni della settimana",
+          "value": "12"
+        },
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        },
+        {
+          "label": "In attesa di conferma",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "09:00–10:00",
+          "Sala Lumo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "12/05/2025",
+          "11:00–12:00",
+          "Sala Vela",
+          "Servizio Brina",
+          "Confermata"
+        ],
+        [
+          "13/05/2025",
+          "09:30–10:30",
+          "Sala Lumo",
+          "Unità Quarzo",
+          "In attesa"
+        ],
+        [
+          "13/05/2025",
+          "14:00–15:30",
+          "Sala Corallo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "10:00–11:00",
+          "Sala Vela",
+          "Gruppo Mirto",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "13:30–14:30",
+          "Sala Lumo",
+          "Servizio Brina",
+          "In attesa"
+        ],
+        [
+          "15/05/2025",
+          "09:00–10:00",
+          "Sala Corallo",
+          "Unità Quarzo",
+          "Confermata"
+        ],
+        [
+          "15/05/2025",
+          "11:00–12:00",
+          "Sala Vela",
+          "Gruppo Mirto",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sale-disponibili",
+      "title": "Sale disponibili",
+      "description": "Elenco delle sale e delle dotazioni utili per pianificare una riunione.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "3"
+        },
+        {
+          "label": "Posti complessivi",
+          "value": "42"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Luogo"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "12",
+          "Schermo, tavolo modulare",
+          "Piano 1, ala nord"
+        ],
+        [
+          "Sala Vela",
+          "16",
+          "Schermo, videoconferenza",
+          "Piano 2, ala est"
+        ],
+        [
+          "Sala Corallo",
+          "14",
+          "Lavagna, tavolo modulare",
+          "Piano 1, ala sud"
+        ],
+        [
+          "Sala Brina",
+          "10",
+          "Schermo, lavagna",
+          "Piano 2, ala ovest"
+        ],
+        [
+          "Sala Mirto",
+          "8",
+          "Tavolo modulare",
+          "Piano terra, ala nord"
+        ],
+        [
+          "Sala Quarzo",
+          "18",
+          "Schermo, videoconferenza",
+          "Piano 3, ala est"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Luogo"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Richieste recenti da confermare o aggiornare prima dell'inserimento nel calendario.",
+      "metrics": [
+        {
+          "label": "Da valutare",
+          "value": "2"
+        },
+        {
+          "label": "Confermate oggi",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "13/05/2025",
+          "09:30–10:30",
+          "Sala Lumo",
+          "Unità Quarzo",
+          "In attesa"
+        ],
+        [
+          "14/05/2025",
+          "13:30–14:30",
+          "Sala Lumo",
+          "Servizio Brina",
+          "In attesa"
+        ],
+        [
+          "16/05/2025",
+          "10:00–11:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "Da verificare"
+        ],
+        [
+          "16/05/2025",
+          "14:00–15:00",
+          "Sala Corallo",
+          "Gruppo Mirto",
+          "Confermata"
+        ],
+        [
+          "19/05/2025",
+          "09:00–10:30",
+          "Sala Vela",
+          "Servizio Brina",
+          "Confermata"
+        ],
+        [
+          "19/05/2025",
+          "11:00–12:00",
+          "Sala Corallo",
+          "Unità Quarzo",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
